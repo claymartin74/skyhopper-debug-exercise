@@ -1,0 +1,38 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test / coverage artifacts
+[Tt]est[Rr]esult*/
+*.coverage
+*.coverlet.json
+coverage*.json
+coverage*.xml
+
+# NuGet
+*.nupkg
+.packages/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# -----------------------------------------------------------------------------
+# INTERVIEWER ONLY: the answer key must never be committed to the public repo.
+# -----------------------------------------------------------------------------
+ANSWER_KEY.md
